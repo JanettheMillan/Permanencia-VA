@@ -1,0 +1,5 @@
+PyQt5
+opencv-python
+ultralytics
+deep_sort_realtime
+pandas
