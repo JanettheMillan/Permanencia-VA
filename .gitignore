@@ -1,0 +1,24 @@
+# Entornos virtuales
+.venv/
+env/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Reportes generados
+reporte_final.csv
+reportes.xlsx
+
+# Salidas comunes de Ultralytics / ML
+runs/
+
+# Sistema operativo / editor
+.DS_Store
+Thumbs.db
+.vscode/
